@@ -12,7 +12,8 @@
       "headers": [
         { "key": "Access-Control-Allow-Origin", "value": "*" },
         { "key": "Access-Control-Allow-Methods", "value": "GET,POST,PUT,PATCH,DELETE,OPTIONS" },
-        { "key": "Access-Control-Allow-Headers", "value": "authorization, apikey, content-type, x-client-info, prefer" },
+        { "key": "Access-Control-Allow-Headers", "value": "authorization, apikey, content-type, x-client-info, prefer, x-supabase-api-version, accept-profile, content-profile, range, x-upsert, cache-control, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version" },
+        { "key": "Access-Control-Expose-Headers", "value": "Content-Range, Range, Content-Disposition" },
         { "key": "Access-Control-Allow-Credentials", "value": "true" }
       ]
     }
